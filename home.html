@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Student Form</h2>
+    <form>
+        <div class="row">
+            <label>Name :</label>
+            <input type="text" name="name">
+        </div>
+        <div class="row">
+            <label>Age :</label>
+            <input type="number" name="age">
+        </div>
+        <div class="row">
+            <label>Roll No :</label>
+            <input type="text" name="rollno">
+        </div>
+        <div class="row">
+            <label>Sex :</label>
+            <input type="radio" name="sex" value="Male"> Male
+            <input type="radio" name="sex" value="Female"> Female  
+            <input type="radio" name="sex" value="Other"> Other
+        </div>
+        <div class="row">
+            <label>Sem :</label>
+            <select>
+                <option>Select Semester</option>
+                <option>1st Sem</option>
+                <option>2nd Sem</option>
+                <option>3rd Sem</option>
+                <option>4th Sem</option>
+                <option>5th Sem</option>
+                <option>6th Sem</option>
+                <option>7th Sem</option>
+                <option>8th Sem</option>
+            </select>
+        </div>
+        <div class="row checkbox">
+            <input type="checkbox">
+            <label>I agree</label>
+        </div>
+        <div class="buttons">
+            <input type="reset" value="Cancel">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+</div>
+</body>
+</html>
